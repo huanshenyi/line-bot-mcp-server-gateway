@@ -1,0 +1,26 @@
+{
+  "name": "line-mcp-agent",
+  "version": "1.0.0",
+  "description": "Strands Agent for LINE MCP Gateway",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist/*"
+  },
+  "dependencies": {
+    "@strands-agents/sdk": "^0.1.0",
+    "@modelcontextprotocol/sdk": "^1.8.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "tsx": "^4.19.3",
+    "typescript": "^5.6.2"
+  }
+}
